@@ -58,5 +58,5 @@ flowchart TD
 ## 原型資產
 
 - `route-a/build_scan_slides_v1.py` — 「Scan Slides to PDF v1」shortcut 的建置腳本（5 actions：scan.document → resize 1000 → JPEG 0.3487 → makepdf → save 問位置；Z_PK 97 匯入驗證過）
-- shortcut 的 sqlite 讀取／build／sign／import 工法在 life-os `3_resources/H_Digital-Management/apple-shortcuts/`（knowhow 不在這個 repo）
+- shortcut 的 sqlite 讀取／build／sign／import 工法在 life-os `3_resources/H_Digital-Management/mac-related/apple-shortcuts/`（knowhow 不在這個 repo）
 - 匯出的 .shortcut binary 當年只在本地未進版控，需要時用腳本重建
