@@ -46,6 +46,10 @@
 
 - `batch_convert.py` — Python/OpenCV 命令列版（同管線：Otsu 偵測 → warp → resize → JPEG → PDF），適合 SSH/批次場景；用法 `python3 tools/batch_convert.py OUT_DIR IMG1 IMG2 ...`（需 opencv-python-headless、pillow、numpy）
 
-## 來源
+## 來源與文件
 
-從 life-os `slide-photo-automation` 研究升格而來（Notion Records_Main 2026-10-23）。歷史研究記錄在 life-os `3_resources/H_Digital-Management/slide-photo-automation/`。
+從 life-os `slide-photo-automation` 研究升格而來（Notion Records_Main 2026-10-23，2026-10-25 起獨立 repo、2026-12-10 文件統一遷入）。
+
+- `log.md` — 研究與迭代全紀錄（時間序）
+- `docs/route-a-shortcuts.md` — 緩置的 Shortcuts「掃描文件」路線研究＋工作流圖
+- life-os 側只留索引頁：`3_resources/H_Digital-Management/notes/shot2pdf.md`
